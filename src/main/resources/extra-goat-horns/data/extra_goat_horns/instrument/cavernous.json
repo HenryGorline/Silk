@@ -1,0 +1,6 @@
+{
+  "description": "Cavernous",
+  "range": 48,
+  "sound_event": "minecraft:ambient.cave",
+  "use_duration": 7
+}
